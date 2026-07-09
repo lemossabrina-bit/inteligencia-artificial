@@ -1,0 +1,22 @@
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+section{
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+@media (min-width:768px){
+    main{
+        flex-direction: row;
+    }
+
+    section{
+        flex:1;
+    }
+}
